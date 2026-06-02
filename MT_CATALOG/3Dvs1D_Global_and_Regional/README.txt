@@ -1,0 +1,1 @@
+This directory contains deviatoric moment tensor solutions for the seismic event at 2017-12-01T02:32:44.000000Z. The solutions were derived using a 25–125 s bandpass filter across various global and regional velocity models, and correspond to Figure 6 in the manuscript.

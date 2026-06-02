@@ -1,0 +1,6 @@
+Deviatoric moment tensor solution event  2017-12-01T02:32:44.000000Z using a bandpass filter between 25s-125s and different global and regional velocity models. These results correspond to the Figure 6 of the manuscript,,,,,,,,,,,,,,
+Green's Functions,latitude,longitude,depth (km),mw,strike,dip,rake,mrr,mtt,mpp,mrt,mrp,mtp,mo
+1D_regional,30.734,57.39,6,6,291.7241379,28.44071768,68.27586207,9.06E+17,-6.70E+17,-2.36E+17,4.65E+17,-5.84E+17,6.03E+17,1.26E+18
+MEADM20,30.734,57.39,4,5.95,105.5172414,60,68.27586207,8.21E+17,-6.34E+17,-1.87E+17,5.08E+17,2.29E+16,5.55E+17,1.06E+18
+PREM,30.734,57.39,16,6.05,291.7241379,47.74636302,68.27586207,1.36E+18,-9.12E+17,-4.48E+17,-2.47E+17,-2.78E+17,8.12E+17,1.50E+18
+S29EA,30.734,57.39,1,6.05,93.10344828,35.8703643,43.44827586,8.54E+17,-8.44E+17,-1.01E+16,-4.32E+17,6.97E+17,9.20E+17,1.50E+18
